@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "peaceiris/actions-gh-pages",
+    "synced_tag": "v4.1.0",
+    "synced_commit": "84c30a85c19949d7eee79c4ff27748b70285e453",
+    "archived": false
+  }
+}
